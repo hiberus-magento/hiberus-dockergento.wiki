@@ -45,15 +45,3 @@ curl https://raw.githubusercontent.com/hiberus-magento/hiberus-dockergento/main/
 
 * This project is based on [Dockergento](https://github.com/ModestCoders/magento2-dockergento). Special thanks to **ModestCoders** for their work.
 * Several improvements have been inspired on [Docker-magento](https://github.com/markshust/docker-magento).
-
-<br>
-
-## Copyright
-
-[(c) Hiberus Tecnología](https://hiberus.com).
-
-<br/>
-
-## License
-
-[GNU General Public License, version 3 (GPLv3)](https://opensource.org/licenses/gpl-3.0).
