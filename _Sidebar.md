@@ -32,13 +32,12 @@
     - [n98-magerun](/hiberus-magento/hiberus-dockergento/wiki/n98-magerun)
     - [npm](/hiberus-magento/hiberus-dockergento/wiki/npm)
     - [rebuild](/hiberus-magento/hiberus-dockergento/wiki/rebuild)
-- Mac commands
-    - [copy-from-container](/hiberus-magento/hiberus-dockergento/wiki/opy-from-container)
-    - [copy-to-container](/hiberus-magento/hiberus-dockergento/wiki/copy-to-container)
     - [test-integration](/hiberus-magento/hiberus-dockergento/wiki/test-integration)
     - [test-unit](/hiberus-magento/hiberus-dockergento/wiki/test-unit)
     - [transfer-db](/hiberus-magento/hiberus-dockergento/wiki/transfer-dbn)
     - [transfer-media](/hiberus-magento/hiberus-dockergento/wiki/transfer-media)
     - [varnish-off](/hiberus-magento/hiberus-dockergento/wiki/varnish-off)
     - [varnish-on](/hiberus-magento/hiberus-dockergento/wiki/varnish-on)
-
+- Mac commands
+    - [copy-from-container](/hiberus-magento/hiberus-dockergento/wiki/opy-from-container)
+    - [copy-to-container](/hiberus-magento/hiberus-dockergento/wiki/copy-to-container)
