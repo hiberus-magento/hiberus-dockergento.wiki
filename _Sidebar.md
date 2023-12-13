@@ -1,3 +1,3 @@
 * [Home](/hiberus-magento/hiberus-dockergento/wiki)
     * Commands
-        * [bash](hiberus-magento/hiberus-dockergento/bash)
+        * [bash](/hiberus-magento/hiberus-dockergento/wiki/bash)
