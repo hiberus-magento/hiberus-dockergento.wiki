@@ -25,7 +25,7 @@
     - [[ssl]]
     - [[update]]
 - Extra commands
-    - [[cloud-login]]
+    - [[Cloud Login]]
     - [[cloud]]
     - [[grunt]]
     - [[masquerade]]
