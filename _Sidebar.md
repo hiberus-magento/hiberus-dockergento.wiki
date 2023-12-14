@@ -1,4 +1,4 @@
-* [Introduction](/hiberus-magento/hiberus-dockergento/wiki)
+* [[Introduction]]
 - Main commands
     - [[setup]]
     - [[create-project]]
