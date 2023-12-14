@@ -1,7 +1,7 @@
 * [Introduction](/hiberus-magento/hiberus-dockergento/wiki)
 - Main commands
     - [[setup]]
-    - [[create-project]]
+    - [[create\-project]]
     - [[down]]
     - [[exec]]
     - [[start]]
