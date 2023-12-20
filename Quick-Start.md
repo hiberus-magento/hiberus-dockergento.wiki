@@ -14,7 +14,7 @@ curl https://raw.githubusercontent.com/hiberus-magento/hiberus-dockergento/main/
 
 This command will install all the necessary dependencies, including [jq](https://stedolan.github.io/jq/download/) (version 1.6 or later).
 
-## Creating a New Magento Project
+## 🏗️ Creating a New Magento Project
 
 To install a Magento 2 project directly with a functional Dockerized environment, `hm` provides the `create-project` command.
 
