@@ -32,7 +32,7 @@ hm create-project -e community -v 2.6.2 -p project-name
 
 For more information about the `create-project` command, refer to [[create-project]].
 
-## Setting Up an Existing Project
+## 🧞‍♂️ Setting Up an Existing Project
 
 To Dockerize an existing project, use the following command:
 
