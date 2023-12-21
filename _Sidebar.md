@@ -1,5 +1,6 @@
 * [Introduction](/hiberus-magento/hiberus-dockergento/wiki)
 * [[Quick Start]]
+* [[Custom Command]]
 - Main commands
     - [[setup]]
     - [[create-project]]
